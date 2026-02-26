@@ -1,0 +1,168 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Tema escuro tech */
+body {
+  font-family: Inter, system-ui, sans-serif;
+  background: linear-gradient(180deg, #020617, #020617);
+  color: #e5e7eb;
+  line-height: 1.7;
+}
+
+/* Container */
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Header */
+.header {
+  background: rgba(2, 6, 23, 0.9);
+  border-bottom: 1px solid #1e293b;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+
+/* Logo */
+.logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #38bdf8;
+}
+
+/* Menu */
+.nav {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav a {
+  color: #cbd5f5;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav a:hover {
+  color: #38bdf8;
+}
+
+/* Conteúdo principal */
+.main {
+  padding: 3rem 0;
+  min-height: 80vh;
+}
+
+/* Rodapé */
+.footer {
+  border-top: 1px solid #1e293b;
+  padding: 2rem 0;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+/* Título */
+.page-title {
+  font-size: 2.3rem;
+  margin-bottom: 2.5rem;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+/* Card */
+.card {
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 14px;
+  padding: 2rem;
+  transition: all 0.25s ease;
+}
+
+.card:hover {
+  border-color: #38bdf8;
+  transform: translateY(-4px);
+}
+
+.card h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.8rem;
+}
+
+.description {
+  color: #94a3b8;
+  margin-bottom: 1.5rem;
+}
+
+/* Link */
+.read-more {
+  color: #38bdf8;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.read-more:hover {
+  text-decoration: underline;
+}
+
+/* Artigo */
+.post {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.post-title {
+  font-size: 2.6rem;
+  margin-bottom: 1rem;
+  color: #e5e7eb;
+}
+
+.post-meta {
+  color: #94a3b8;
+  margin-bottom: 2.5rem;
+}
+
+.post-content {
+  font-size: 1.1rem;
+  line-height: 1.9;
+  color: #cbd5f5;
+  margin-bottom: 1.5rem;
+}
+
+.home-text {
+  max-width: 600px;
+  margin-bottom: 2rem;
+  color: #cbd5f5;
+}
+
+.home-button {
+  display: inline-block;
+  background: #38bdf8;
+  color: #020617;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.home-button:hover {
+  opacity: 0.9;
+}

@@ -1,0 +1,18 @@
+[
+{
+  "id": 1,
+  "titulo": "O Futuro da Inteligência Artificial",
+  "autor": "Jynnca",
+  "data": "2025-02-10",
+  "descricao": "Uma análise sobre os próximos passos da inteligência artificial.",
+  "conteudo": "A inteligência artificial deixou de ser um conceito futurista e passou a fazer parte do cotidiano. Hoje, algoritmos de IA são utilizados em assistentes virtuais, sistemas de recomendação, diagnósticos médicos e automação industrial.\n\nNos próximos anos, a tendência é que essas tecnologias se tornem ainda mais integradas à sociedade, aumentando a produtividade e transformando a forma como trabalhamos. No entanto, desafios éticos e questões relacionadas à privacidade e ao uso responsável da tecnologia também ganham destaque, exigindo regulamentações e debates constantes."
+},
+{
+  "id": 2,
+  "titulo": "Next.js e o App Router na Prática",
+  "autor": "Jynnca",
+  "data": "2025-02-15",
+  "descricao": "Entenda como o App Router melhora a organização e o desempenho das aplicações.",
+  "conteudo": "O App Router do Next.js introduz uma nova forma de estruturar aplicações modernas, utilizando conceitos como Server Components, rotas baseadas em pastas e carregamento otimizado de dados.\n\nCom essa abordagem, é possível criar páginas mais performáticas, melhorar o SEO e reduzir a quantidade de JavaScript enviada ao cliente. O App Router também facilita a criação de layouts reutilizáveis e rotas dinâmicas, tornando o desenvolvimento mais escalável e organizado."
+}
+]
